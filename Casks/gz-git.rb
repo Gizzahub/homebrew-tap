@@ -6,25 +6,25 @@ cask "gz-git" do
     end
   end
 
-  version "0.16.0"
+  version "0.16.1"
 
   on_macos do
     on_arm do
-      sha256 "c67ab758ad50a85f1855b62c3ae4e1b3db80bc684e95759e52444c2026e08f68"
+      sha256 "7f196d35beb8513d3b5eb75ff31eb37306ee4cbe280c3bdfb858367dd17ed035"
       url "https://github.com/gizzahub/gzh-cli-gitforge/releases/download/v#{version}/gz-git_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "4ccb99cffa369ca470bfc26c2608d681fc71079a5cc2bc079f75f4a2783ba15c"
+      sha256 "1b0b18fca7c81c0665df73ee0a96aefecd6fa5eb880c5b36a651bdd5dfea9255"
       url "https://github.com/gizzahub/gzh-cli-gitforge/releases/download/v#{version}/gz-git_#{version}_darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "765cc3bf3c483db102f8bb5b39bcadd7fce2547760b51a24a054ef7a9ec4df3d"
+      sha256 "903e29cda3205f9e883307be88759c409e679d5eb5265e566437651466470f15"
       url "https://github.com/gizzahub/gzh-cli-gitforge/releases/download/v#{version}/gz-git_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "7c3e23383bf3d1638fe776625e8458798127408e5052c34474ee047c172b4886"
+      sha256 "33a7dd9978122e1ed20b3c7df4ba20fb0b63709b0a84b7faad0a0cd203995127"
       url "https://github.com/gizzahub/gzh-cli-gitforge/releases/download/v#{version}/gz-git_#{version}_linux_x86_64.tar.gz"
     end
   end
